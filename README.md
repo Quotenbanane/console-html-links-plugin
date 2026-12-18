@@ -1,11 +1,5 @@
 # console-html-links
 
-[![Build Status](https://ci.jenkins.io/job/Plugins/job/console-html-links-plugin/job/master/badge/icon)](https://ci.jenkins.io/job/Plugins/job/console-html-links-plugin/job/master/)
-[![Contributors](https://img.shields.io/github/contributors/jenkinsci/console-html-links-plugin.svg)](https://github.com/jenkinsci/console-html-links-plugin/graphs/contributors)
-[![Jenkins Plugin](https://img.shields.io/jenkins/plugin/v/console-html-links.svg)](https://plugins.jenkins.io/console-html-links)
-[![GitHub release](https://img.shields.io/github/release/jenkinsci/console-html-links-plugin.svg?label=changelog)](https://github.com/jenkinsci/console-html-links-plugin/releases/latest)
-[![Jenkins Plugin Installs](https://img.shields.io/jenkins/plugin/i/console-html-links.svg?color=blue)](https://plugins.jenkins.io/console-html-links)
-
 ## Introduction
 
 TODO Describe what your plugin does here
@@ -20,7 +14,7 @@ configuration-as-code examples.
 TODO Decide where you're going to host your issues, the default is Jenkins JIRA, but you can also enable GitHub issues,
 If you use GitHub issues there's no need for this section; else add the following line:
 
-Report issues and enhancements in the [Jenkins issue tracker](https://issues.jenkins-ci.org/).
+Report issues and enhancements in the [Jenkins issue tracker](https://issues.jenkins.io/).
 
 ## Contributing
 
